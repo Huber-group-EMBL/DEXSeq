@@ -1,6 +1,6 @@
 Package: DEXSeq
 Title: Inference of differential exon usage in RNA-Seq
-Version: 1.61.1
+Version: 1.61.2
 Authors@R: c(
     person("Simon", "Anders", , "sanders@fs.tum.de", role = "aut"),
     person("Alejandro", "Reyes", , "alejandro.reyes.ds@gmail.com", role = c("aut", "ccp"),

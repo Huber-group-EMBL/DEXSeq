@@ -79,6 +79,10 @@ plotDEXSeq <- function(
   colorlinesB <- ifelse(each <= FDR, "#9E109B", "#666666") # slanted solid lines
   colorlinesB[is.na(colorlinesB)] <- "#666666"
 
+  # Restore the caller's graphical parameters (this also resets layout())
+  oldPar <- par(no.readonly = TRUE)
+  on.exit(par(oldPar), add = TRUE)
+
   ################## DETERMINE THE LAYOUT OF THE PLOT DEPENDING OF THE OPTIONS THE USER PROVIDES ###########
   if (length(unlist(start(genomicData))) > 0) {
     sub <- data.frame(
