@@ -23,7 +23,7 @@ spliced into transcripts (alternative splicing). Note, however, that DEU
 is a more general concept than alternative splicing, since it also
 includes changes in the usage of alternative transcript start sites and
 polyadenylation sites, which can cause differential usage of exons at
-the 5’ and 3’ boundary of transcripts. DEXSeq package version: 1.61.2
+the 5’ and 3’ boundary of transcripts. DEXSeq package version: 1.61.3
 
 ## Overview
 
@@ -1481,7 +1481,7 @@ the generation of the present document.
 sessionInfo()
 ```
 
-    ## R Under development (unstable) (2026-11-28 r91005)
+    ## R Under development (unstable) (2026-11-30 r91009)
     ## Platform: x86_64-pc-linux-gnu
     ## Running under: Ubuntu 26.04.1 LTS
     ## 
@@ -1503,28 +1503,28 @@ sessionInfo()
     ## [8] base     
     ## 
     ## other attached packages:
-    ##  [1] DEXSeq_1.61.2               DESeq2_1.55.0              
+    ##  [1] DEXSeq_1.61.3               DESeq2_1.55.0              
     ##  [3] SummarizedExperiment_1.45.0 MatrixGenerics_1.27.0      
     ##  [5] matrixStats_1.5.0           BiocParallel_1.49.0        
     ##  [7] GenomeInfoDb_1.51.0         GenomicAlignments_1.51.0   
     ##  [9] Rsamtools_2.31.0            Biostrings_2.83.1          
     ## [11] XVector_0.55.0              pasillaBamSubset_0.53.0    
     ## [13] txdbmaker_1.9.0             GenomicFeatures_1.67.0     
-    ## [15] AnnotationDbi_1.77.1        Biobase_2.75.0             
+    ## [15] AnnotationDbi_1.77.1        Biobase_2.75.1             
     ## [17] GenomicRanges_1.67.0        Seqinfo_1.5.0              
-    ## [19] IRanges_2.49.0              S4Vectors_0.53.0           
-    ## [21] BiocGenerics_0.61.0         generics_0.1.4             
+    ## [19] IRanges_2.49.0              S4Vectors_0.53.1           
+    ## [21] BiocGenerics_0.61.1         generics_0.1.4             
     ## [23] BiocStyle_2.43.0           
     ## 
     ## loaded via a namespace (and not attached):
-    ##  [1] DBI_1.3.0            bitops_1.1-0         httr2_1.3.0         
-    ##  [4] biomaRt_2.71.0       rlang_1.3.0          magrittr_2.0.5      
+    ##  [1] DBI_1.4.0            bitops_1.1-0         httr2_1.3.0         
+    ##  [4] biomaRt_2.71.1       rlang_1.3.0          magrittr_2.0.5      
     ##  [7] otel_0.3.0           compiler_4.7.0       RSQLite_3.54.1      
     ## [10] png_0.1-9            systemfonts_1.3.4    vctrs_0.7.3         
     ## [13] stringr_1.6.0        pkgconfig_2.0.3      crayon_1.5.3        
     ## [16] fastmap_1.2.0        dbplyr_2.6.0         rmarkdown_2.32      
     ## [19] UCSC.utils_1.11.0    ragg_1.5.2           bit_4.6.0           
-    ## [22] xfun_0.62            cachem_1.1.0         cigarillo_1.5.0     
+    ## [22] xfun_0.63            cachem_1.1.0         cigarillo_1.5.0     
     ## [25] jsonlite_2.0.0       progress_1.2.3       blob_1.3.0          
     ## [28] DelayedArray_0.41.0  parallel_4.7.0       prettyunits_1.2.0   
     ## [31] R6_2.6.1             bslib_0.12.0         stringi_1.8.9       
