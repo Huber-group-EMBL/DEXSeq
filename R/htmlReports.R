@@ -247,7 +247,7 @@ DEXSeqHTML <- function(
   genetable <- do.call(rbind, genetable)
   genetable <- cbind(geneID = rownames(genetable), genetable)
 
-  if (is(mart, "Mart")) {
+  if (is(mart, "Mart") && requireNamespace("biomaRt", quietly = TRUE)) {
     if (attributes(mart)$dataset != "") {
       forvalues <- strsplit(as.character(genetable$geneID), "+", fixed = TRUE)
       names(forvalues) <- genetable$geneID
@@ -255,7 +255,7 @@ DEXSeqHTML <- function(
         warning("length(filter) > 2, only first element will be taken")
         filter <- filter[1]
       }
-      extra <- getBM(
+      extra <- biomaRt::getBM(
         attributes = c(filter, attributes),
         filters = filter,
         values = unlist(forvalues),
@@ -281,8 +281,11 @@ DEXSeqHTML <- function(
     } else {
       warning("No dataset in biomart specified")
     }
-  } else if (mart != "") {
-    warning("Please provide a Mart class object for parameter mart")
+  } else if (nzchar(mart)) {
+    warning(
+      "Please provide a Mart class object for parameter mart ",
+      "and ensure the biomaRt package is installed."
+    )
   }
 
   if (!is.null(extraCols)) {

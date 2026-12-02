@@ -30,7 +30,6 @@ Depends:
     SummarizedExperiment
 Imports: 
     BiocGenerics,
-    biomaRt,
     genefilter,
     geneplotter,
     hwriter,
@@ -39,6 +38,7 @@ Imports:
     statmod,
     stringr
 Suggests: 
+    biomaRt,
     BiocStyle,
     GenomeInfoDb,
     GenomicAlignments,
@@ -57,4 +57,4 @@ biocViews: ImmunoOncology, Sequencing, RNASeq, DifferentialExpression,
     AlternativeSplicing, DifferentialSplicing, GeneExpression,
     Visualization
 Encoding: UTF-8
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.1.1

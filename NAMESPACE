@@ -39,7 +39,6 @@ import(IRanges)
 import(Rsamtools)
 import(S4Vectors)
 import(SummarizedExperiment)
-import(biomaRt)
 import(genefilter)
 import(geneplotter)
 import(hwriter)
@@ -47,28 +46,36 @@ import(methods)
 import(statmod)
 import(stringr)
 importFrom(AnnotationDbi,select)
-importFrom(grDevices,colorRamp)
-importFrom(grDevices,colorRampPalette)
-importFrom(grDevices,dev.off)
-importFrom(grDevices,palette.colors)
-importFrom(grDevices,rgb)
-importFrom(grDevices,svg)
-importFrom(graphics,abline)
-importFrom(graphics,axis)
-importFrom(graphics,hist)
-importFrom(graphics,layout)
-importFrom(graphics,mtext)
-importFrom(graphics,par)
-importFrom(graphics,plot.new)
-importFrom(graphics,plot.window)
-importFrom(graphics,rect)
-importFrom(graphics,segments)
-importFrom(stats,as.formula)
-importFrom(stats,coefficients)
-importFrom(stats,model.matrix)
-importFrom(stats,relevel)
-importFrom(stats,runif)
-importFrom(stats,terms)
-importFrom(stats,weighted.mean)
-importFrom(utils,read.delim)
-importFrom(utils,read.table)
+importFrom(grDevices,
+  colorRamp,
+  colorRampPalette,
+  dev.off,
+  palette.colors,
+  rgb,
+  svg
+)
+importFrom(graphics,
+  abline,
+  axis,
+  hist,
+  layout,
+  mtext,
+  par,
+  plot.new,
+  plot.window,
+  rect,
+  segments
+)
+importFrom(stats,
+  as.formula,
+  coefficients,
+  model.matrix,
+  relevel,
+  runif,
+  terms,
+  weighted.mean
+)
+importFrom(utils,
+  read.delim,
+  read.table
+)
